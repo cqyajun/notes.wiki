@@ -6,3 +6,6 @@ mysql:
 
    redis:
    https://github.com/garyburd/redigo 
+
+beego:
+静态目录设置: beego.SetStaticPath("/img","static/img") 
