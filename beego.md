@@ -1,4 +1,4 @@
-Welcome to the notes wiki!
+
 mysql:
    https://github.com/astaxie/build-web-application-with-golang/blob/master/zh/05.2.md
 
