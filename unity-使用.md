@@ -12,3 +12,13 @@ AI：BehaviorDesigner和A* Pathfinding Project Pro
 着色器：Shader Forge，Amplify Shader Editor
 
 效率：Fullscreen Editor、Hi erachy Pro、Easy Main Menu
+
+
+----------------------
+功能：1、POST GET 
+2、uniwebview --内嵌框架
+3、spritereander 动画播放
+4、新手引导模块 
+
+
+
